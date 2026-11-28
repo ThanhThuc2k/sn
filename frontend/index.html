@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Chị ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- Màn hình mở đầu -->
+  <div id="intro-overlay">
+    <div class="intro-card">
+      <span class="intro-pill">Birthday Card</span>
+      <h2>Gửi chị nhân ngày sinh nhật</h2>
+      <p>Một chiếc thiệp nhỏ em làm nhanh để chúc mừng tuổi mới của chị.</p>
+      <button type="button" class="btn-open" id="open-btn">Mở thiệp</button>
+    </div>
+  </div>
+
+  <!-- Nội dung chính -->
+  <main class="container" id="main-content">
+    <section class="card">
+      <span class="top-tag">Happy 23rd Birthday</span>
+      <h1>Chúc Mừng Sinh Nhật!</h1>
+      <p class="sub-heading">Chúc chị có một ngày thật vui và nhiều năng lượng tích cực</p>
+
+      <!-- Sân khấu Bánh kem 3D -->
+      <div class="cake-3d-stage" id="cake-stage">
+        <canvas id="cake-3d-canvas"></canvas>
+        <button type="button" class="cake-controls-hint" id="candle-btn">
+          🕯️ Chạm để thổi nến • Kéo để xoay 360°
+        </button>
+      </div>
+
+      <!-- Lời chúc -->
+      <article class="message-box">
+        <p class="greeting">Chào chị,</p>
+        <p>
+          Bước sang tuổi 23, chúc chị luôn nhiều sức khỏe, công việc suôn sẻ, tài chính rủng rỉnh và lúc nào cũng giữ được tinh thần thoải mái, tích cực. Mong mọi dự định sắp tới của chị đều diễn ra thuận lợi như ý.
+        </p>
+        <p>
+          Chúc chị có một ngày sinh nhật thật vui vẻ và trọn vẹn!
+        </p>
+        <div class="message-sign">— Chúc mừng sinh nhật chị 🎂</div>
+      </article>
+
+      <div class="highlights">
+        <div class="highlight-card">
+          <h3>Sức khỏe & Bình an</h3>
+          <p>Luôn vui vẻ, nhiều năng lượng tích cực mỗi ngày.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Công việc suôn sẻ</h3>
+          <p>Mọi kế hoạch tuổi 23 đều thuận lợi, hanh thông.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Tài chính rủng rỉnh</h3>
+          <p>Làm đâu thắng đó, tiền vào đều đều.</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn accent" id="firework-btn">🎆 Bắn pháo hoa</button>
+        <button type="button" class="btn" id="music-btn">🎵 Nhạc nền: Bật</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast">✨ Đã thổi nến! Chúc mọi dự định tuổi 23 của chị đều thành hiện thực.</div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
